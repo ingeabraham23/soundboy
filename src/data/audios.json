@@ -119,95 +119,6 @@
     ]
   },
   {
-    "nombre": "BLOOD",
-    "audios": [
-      {
-        "nombre": "blood ahora si somos carnales hasta la muerte",
-        "archivo": "blood ahora si somos carnales hasta la muerte.mp3"
-      },
-      {
-        "nombre": "blood cacaraquea",
-        "archivo": "blood cacaraquea.mp3"
-      },
-      {
-        "nombre": "blood callate el hocico ese",
-        "archivo": "blood callate el hocico ese.mp3"
-      },
-      {
-        "nombre": "blood calmantes montes ese ok",
-        "archivo": "blood calmantes montes ese ok.mp3"
-      },
-      {
-        "nombre": "blood chale solo comparto mi cuarto con una vieja",
-        "archivo": "blood chale solo comparto mi cuarto con una vieja.mp3"
-      },
-      {
-        "nombre": "blood esta de aquellas tu mamasita homs",
-        "archivo": "blood esta de aquellas tu mamasita homs.mp3"
-      },
-      {
-        "nombre": "blood ey estuvo suave como te descontaste a esos putos",
-        "archivo": "blood ey estuvo suave como te descontaste a esos putos.mp3"
-      },
-      {
-        "nombre": "blood hdspm men",
-        "archivo": "blood hdspm men.mp3"
-      },
-      {
-        "nombre": "blood in blood tu no te puedes perdonar",
-        "archivo": "blood in blood tu no te puedes perdonar.mp3"
-      },
-      {
-        "nombre": "blood mañana es domingo pues no van a ir a misa pendejo",
-        "archivo": "blood mañana es domingo pues no van a ir a misa pendejo.mp3"
-      },
-      {
-        "nombre": "blood me gusta el campo ese",
-        "archivo": "blood me gusta el campo ese.mp3"
-      },
-      {
-        "nombre": "blood para mi jefito salud",
-        "archivo": "blood para mi jefito salud.mp3"
-      },
-      {
-        "nombre": "blood que paso ese dijiste que nunca hibas a volver",
-        "archivo": "blood que paso ese dijiste que nunca hibas a volver.mp3"
-      },
-      {
-        "nombre": "blood sabes que mr chale tu no eres el gallo aqui",
-        "archivo": "blood sabes que mr chale tu no eres el gallo aqui.mp3"
-      },
-      {
-        "nombre": "blood si no tuvierera esa placa veriamos quien es mas chingon",
-        "archivo": "blood si no tuvierera esa placa veriamos quien es mas chingon.mp3"
-      },
-      {
-        "nombre": "blood wachen el paisaje homies me voy a hacer un chante de poca madre",
-        "archivo": "blood wachen el paisaje homies me voy a hacer un chante de poca madre.mp3"
-      },
-      {
-        "nombre": "blood y esa ranfla quema o que ese chale es de un cliente no la podemos tocar",
-        "archivo": "blood y esa ranfla quema o que ese chale es de un cliente no la podemos tocar.mp3"
-      },
-      {
-        "nombre": "sangre por sangre foto",
-        "archivo": "sangre por sangre foto.mp3"
-      },
-      {
-        "nombre": "sangre por sangre oye pendejo estoy en mi hora de lunch",
-        "archivo": "sangre por sangre oye pendejo estoy en mi hora de lunch.mp3"
-      },
-      {
-        "nombre": "sangre x sangre cuando no esperas nada y obtienes todo",
-        "archivo": "sangre x sangre cuando no esperas nada y obtienes todo.mp3"
-      },
-      {
-        "nombre": "sangre x sangre tu me las vas a pagar un dia de estos gringo",
-        "archivo": "sangre x sangre tu me las vas a pagar un dia de estos gringo.mp3"
-      }
-    ]
-  },
-  {
     "nombre": "Breaking bad",
     "audios": [
       {
@@ -374,6 +285,806 @@
     ]
   },
   {
+    "nombre": "Espacio deportivo",
+    "audios": [
+      {
+        "nombre": "callenselosojospepe",
+        "archivo": "callenselosojospepe.mp3"
+      },
+      {
+        "nombre": "dios nos lo dio y dios nos lo quito",
+        "archivo": "dios nos lo dio y dios nos lo quito.mp3"
+      },
+      {
+        "nombre": "en medio de tus piernas_01",
+        "archivo": "en medio de tus piernas_01.mp3"
+      },
+      {
+        "nombre": "en mexico esos se dice que son barberos",
+        "archivo": "en mexico esos se dice que son barberos.mp3"
+      },
+      {
+        "nombre": "espacio 14 febrero doble gasto",
+        "archivo": "espacio 14 febrero doble gasto.mp3"
+      },
+      {
+        "nombre": "espacio a la larga te acostumbras",
+        "archivo": "espacio a la larga te acostumbras.mp3"
+      },
+      {
+        "nombre": "espacio a quien dios tenga en su santa gloria",
+        "archivo": "espacio a quien dios tenga en su santa gloria.mp3"
+      },
+      {
+        "nombre": "espacio abriguense minimo una chaquetita",
+        "archivo": "espacio abriguense minimo una chaquetita.mp3"
+      },
+      {
+        "nombre": "espacio al chiquito que nada le falte",
+        "archivo": "espacio al chiquito que nada le falte.mp3"
+      },
+      {
+        "nombre": "espacio alegenle a lampayer",
+        "archivo": "espacio alegenle a lampayer.mp3"
+      },
+      {
+        "nombre": "espacio alerta alcoholica caguma",
+        "archivo": "espacio alerta alcoholica caguma.mp3"
+      },
+      {
+        "nombre": "espacio alerta alcoholica",
+        "archivo": "espacio alerta alcoholica.mp3"
+      },
+      {
+        "nombre": "espacio alex tu eres el heroe de esta pelicula",
+        "archivo": "espacio alex tu eres el heroe de esta pelicula.mp3"
+      },
+      {
+        "nombre": "espacio alias el pelon",
+        "archivo": "espacio alias el pelon.mp3"
+      },
+      {
+        "nombre": "espacio arrancate imbecil",
+        "archivo": "espacio arrancate imbecil.mp3"
+      },
+      {
+        "nombre": "espacio aunque no lo creas wey",
+        "archivo": "espacio aunque no lo creas wey.mp3"
+      },
+      {
+        "nombre": "espacio boda trompeta",
+        "archivo": "espacio boda trompeta.mp3"
+      },
+      {
+        "nombre": "espacio buenas tardeeeeeees",
+        "archivo": "espacio buenas tardeeeeeees.mp3"
+      },
+      {
+        "nombre": "espacio callate la boca idiota",
+        "archivo": "espacio callate la boca idiota.mp3"
+      },
+      {
+        "nombre": "espacio callate los ojos hombre",
+        "archivo": "espacio callate los ojos hombre.mp3"
+      },
+      {
+        "nombre": "espacio chamaca huevona",
+        "archivo": "espacio chamaca huevona.mp3"
+      },
+      {
+        "nombre": "espacio chamaco pelado",
+        "archivo": "espacio chamaco pelado.mp3"
+      },
+      {
+        "nombre": "espacio chiflido ctm",
+        "archivo": "espacio chiflido ctm.mp3"
+      },
+      {
+        "nombre": "espacio chulo socavon 2",
+        "archivo": "espacio chulo socavon 2.mp3"
+      },
+      {
+        "nombre": "espacio chulo socavon mi reina",
+        "archivo": "espacio chulo socavon mi reina.mp3"
+      },
+      {
+        "nombre": "espacio chulo tronador mi reina",
+        "archivo": "espacio chulo tronador mi reina.mp3"
+      },
+      {
+        "nombre": "espacio con esa cara de indio",
+        "archivo": "espacio con esa cara de indio.mp3"
+      },
+      {
+        "nombre": "espacio cromasela",
+        "archivo": "espacio cromasela.mp3"
+      },
+      {
+        "nombre": "espacio cual chiquito esta bien grandote",
+        "archivo": "espacio cual chiquito esta bien grandote.mp3"
+      },
+      {
+        "nombre": "espacio culo no a travieso no",
+        "archivo": "espacio culo no a travieso no.mp3"
+      },
+      {
+        "nombre": "espacio de chicharron y de costilla",
+        "archivo": "espacio de chicharron y de costilla.mp3"
+      },
+      {
+        "nombre": "espacio de lecheria a rojo gomez",
+        "archivo": "espacio de lecheria a rojo gomez.mp3"
+      },
+      {
+        "nombre": "espacio definitivamente no no declaro fan de ese caballero",
+        "archivo": "espacio definitivamente no no declaro fan de ese caballero.mp3"
+      },
+      {
+        "nombre": "espacio deja de platicar idiota",
+        "archivo": "espacio deja de platicar idiota.mp3"
+      },
+      {
+        "nombre": "espacio dia del beso",
+        "archivo": "espacio dia del beso.mp3"
+      },
+      {
+        "nombre": "espacio echale mas enjundia chiquitin",
+        "archivo": "espacio echale mas enjundia chiquitin.mp3"
+      },
+      {
+        "nombre": "espacio el 14 de febrero tamal con pelos",
+        "archivo": "espacio el 14 de febrero tamal con pelos.mp3"
+      },
+      {
+        "nombre": "espacio el chupas",
+        "archivo": "espacio el chupas.mp3"
+      },
+      {
+        "nombre": "espacio el esta enfermito de la cabeza",
+        "archivo": "espacio el esta enfermito de la cabeza.mp3"
+      },
+      {
+        "nombre": "espacio el tamal y el taquero",
+        "archivo": "espacio el tamal y el taquero.mp3"
+      },
+      {
+        "nombre": "espacio enlazando con estacion",
+        "archivo": "espacio enlazando con estacion.mp3"
+      },
+      {
+        "nombre": "espacio eres un ignorante que no sabe nada",
+        "archivo": "espacio eres un ignorante que no sabe nada.mp3"
+      },
+      {
+        "nombre": "espacio es que esta si me llega we",
+        "archivo": "espacio es que esta si me llega we.mp3"
+      },
+      {
+        "nombre": "espacio esa payasada no es musica 2",
+        "archivo": "espacio esa payasada no es musica 2.mp3"
+      },
+      {
+        "nombre": "espacio esa payasada no es musica",
+        "archivo": "espacio esa payasada no es musica.mp3"
+      },
+      {
+        "nombre": "espacio esa si es musica alejandro",
+        "archivo": "espacio esa si es musica alejandro.mp3"
+      },
+      {
+        "nombre": "espacio ese perro ya pide que lo duerman",
+        "archivo": "espacio ese perro ya pide que lo duerman.mp3"
+      },
+      {
+        "nombre": "espacio esta coginiza padre santo",
+        "archivo": "espacio esta coginiza padre santo.mp3"
+      },
+      {
+        "nombre": "espacio frankie rivers",
+        "archivo": "espacio frankie rivers.mp3"
+      },
+      {
+        "nombre": "espacio gente arrastrada",
+        "archivo": "espacio gente arrastrada.mp3"
+      },
+      {
+        "nombre": "espacio gran lunes",
+        "archivo": "espacio gran lunes.mp3"
+      },
+      {
+        "nombre": "espacio guaracha",
+        "archivo": "espacio guaracha.mp3"
+      },
+      {
+        "nombre": "espacio hay apa",
+        "archivo": "espacio hay apa.mp3"
+      },
+      {
+        "nombre": "espacio hay compadre 2",
+        "archivo": "espacio hay compadre 2.mp3"
+      },
+      {
+        "nombre": "espacio hay compadre",
+        "archivo": "espacio hay compadre.mp3"
+      },
+      {
+        "nombre": "espacio hay dejame",
+        "archivo": "espacio hay dejame.mp3"
+      },
+      {
+        "nombre": "espacio hay perdon crei que eras nachito",
+        "archivo": "espacio hay perdon crei que eras nachito.mp3"
+      },
+      {
+        "nombre": "espacio hay que papayota",
+        "archivo": "espacio hay que papayota.mp3"
+      },
+      {
+        "nombre": "espacio hay wey 2",
+        "archivo": "espacio hay wey 2.mp3"
+      },
+      {
+        "nombre": "espacio hay wey",
+        "archivo": "espacio hay wey.mp3"
+      },
+      {
+        "nombre": "espacio hijos de mi pa lorenzo",
+        "archivo": "espacio hijos de mi pa lorenzo.mp3"
+      },
+      {
+        "nombre": "espacio hijos de mipa lorenzo y mi ma canuda",
+        "archivo": "espacio hijos de mipa lorenzo y mi ma canuda.mp3"
+      },
+      {
+        "nombre": "espacio hola amor yujuyuju",
+        "archivo": "espacio hola amor yujuyuju.mp3"
+      },
+      {
+        "nombre": "espacio hola mis viejitos mayatones",
+        "archivo": "espacio hola mis viejitos mayatones.mp3"
+      },
+      {
+        "nombre": "espacio hola te amo",
+        "archivo": "espacio hola te amo.mp3"
+      },
+      {
+        "nombre": "espacio hoy es viernes",
+        "archivo": "espacio hoy es viernes.mp3"
+      },
+      {
+        "nombre": "espacio informacion que sirve trafico y clima cada 15",
+        "archivo": "espacio informacion que sirve trafico y clima cada 15.mp3"
+      },
+      {
+        "nombre": "espacio inutileza",
+        "archivo": "espacio inutileza.mp3"
+      },
+      {
+        "nombre": "espacio ira tu chiquito",
+        "archivo": "espacio ira tu chiquito.mp3"
+      },
+      {
+        "nombre": "espacio juan toral y gory",
+        "archivo": "espacio juan toral y gory.mp3"
+      },
+      {
+        "nombre": "espacio jueves de besar cesareas y de limpiarle la baba al chiquito ajeno",
+        "archivo": "espacio jueves de besar cesareas y de limpiarle la baba al chiquito ajeno.mp3"
+      },
+      {
+        "nombre": "espacio la que quieran se las toco",
+        "archivo": "espacio la que quieran se las toco.mp3"
+      },
+      {
+        "nombre": "espacio la wera bien buenas tardes",
+        "archivo": "espacio la wera bien buenas tardes.mp3"
+      },
+      {
+        "nombre": "espacio lambiscon",
+        "archivo": "espacio lambiscon.mp3"
+      },
+      {
+        "nombre": "espacio las trae calibradas para carretera",
+        "archivo": "espacio las trae calibradas para carretera.mp3"
+      },
+      {
+        "nombre": "espacio le cierras por fuera wey",
+        "archivo": "espacio le cierras por fuera wey.mp3"
+      },
+      {
+        "nombre": "espacio llegaron los gorrones",
+        "archivo": "espacio llegaron los gorrones.mp3"
+      },
+      {
+        "nombre": "espacio llegas tarde estupido calvo te descontare la paga de un dia",
+        "archivo": "espacio llegas tarde estupido calvo te descontare la paga de un dia.mp3"
+      },
+      {
+        "nombre": "espacio lunes principio de semana no voy a trabajar",
+        "archivo": "espacio lunes principio de semana no voy a trabajar.mp3"
+      },
+      {
+        "nombre": "espacio maldita sabandija",
+        "archivo": "espacio maldita sabandija.mp3"
+      },
+      {
+        "nombre": "espacio maldito pelon te voy a partir la",
+        "archivo": "espacio maldito pelon te voy a partir la.mp3"
+      },
+      {
+        "nombre": "espacio maldito pelon",
+        "archivo": "espacio maldito pelon.mp3"
+      },
+      {
+        "nombre": "espacio maleña la hora que naciste perro",
+        "archivo": "espacio maleña la hora que naciste perro.mp3"
+      },
+      {
+        "nombre": "espacio mexico mexico ra ra ra",
+        "archivo": "espacio mexico mexico ra ra ra.mp3"
+      },
+      {
+        "nombre": "espacio miercoles dia flojo",
+        "archivo": "espacio miercoles dia flojo.mp3"
+      },
+      {
+        "nombre": "espacio muchacho huevon",
+        "archivo": "espacio muchacho huevon.mp3"
+      },
+      {
+        "nombre": "espacio muchachones sawuen el desodorante porque este es un rolon",
+        "archivo": "espacio muchachones sawuen el desodorante porque este es un rolon.mp3"
+      },
+      {
+        "nombre": "espacio muy cachetona",
+        "archivo": "espacio muy cachetona.mp3"
+      },
+      {
+        "nombre": "espacio no el otro imbecil",
+        "archivo": "espacio no el otro imbecil.mp3"
+      },
+      {
+        "nombre": "espacio no es mi chamba",
+        "archivo": "espacio no es mi chamba.mp3"
+      },
+      {
+        "nombre": "espacio no me pegues con las hojas",
+        "archivo": "espacio no me pegues con las hojas.mp3"
+      },
+      {
+        "nombre": "espacio no se puede uno equivocar",
+        "archivo": "espacio no se puede uno equivocar.mp3"
+      },
+      {
+        "nombre": "espacio no seas arrastrado",
+        "archivo": "espacio no seas arrastrado.mp3"
+      },
+      {
+        "nombre": "espacio no sera puñal",
+        "archivo": "espacio no sera puñal.mp3"
+      },
+      {
+        "nombre": "espacio no sere pedro picapiedra",
+        "archivo": "espacio no sere pedro picapiedra.mp3"
+      },
+      {
+        "nombre": "espacio no sirve pa nada 2",
+        "archivo": "espacio no sirve pa nada 2.mp3"
+      },
+      {
+        "nombre": "espacio no sirve pa nada",
+        "archivo": "espacio no sirve pa nada.mp3"
+      },
+      {
+        "nombre": "espacio no te sobregires",
+        "archivo": "espacio no te sobregires.mp3"
+      },
+      {
+        "nombre": "espacio ojala que ya una olidita de perdida",
+        "archivo": "espacio ojala que ya una olidita de perdida.mp3"
+      },
+      {
+        "nombre": "espacio oler un tamal de dedito y chorro",
+        "archivo": "espacio oler un tamal de dedito y chorro.mp3"
+      },
+      {
+        "nombre": "espacio orale me da hueva",
+        "archivo": "espacio orale me da hueva.mp3"
+      },
+      {
+        "nombre": "espacio otra vez el quistes ovaricos hablando puras incoherencias",
+        "archivo": "espacio otra vez el quistes ovaricos hablando puras incoherencias.mp3"
+      },
+      {
+        "nombre": "espacio paleros pagados exactamente igual que tu vendiendo su dignidad",
+        "archivo": "espacio paleros pagados exactamente igual que tu vendiendo su dignidad.mp3"
+      },
+      {
+        "nombre": "espacio papayon",
+        "archivo": "espacio papayon.mp3"
+      },
+      {
+        "nombre": "espacio pepe esta payasada no es musica",
+        "archivo": "espacio pepe esta payasada no es musica.mp3"
+      },
+      {
+        "nombre": "espacio pero te agradezco tu opinion que no me sirve de nada",
+        "archivo": "espacio pero te agradezco tu opinion que no me sirve de nada.mp3"
+      },
+      {
+        "nombre": "espacio pero te agradezcon tu opinion que no me sirve de nada",
+        "archivo": "espacio pero te agradezcon tu opinion que no me sirve de nada.mp3"
+      },
+      {
+        "nombre": "espacio placentas truncas",
+        "archivo": "espacio placentas truncas.mp3"
+      },
+      {
+        "nombre": "espacio por eso lo estoy mencionando estupido que crees que no lo se",
+        "archivo": "espacio por eso lo estoy mencionando estupido que crees que no lo se.mp3"
+      },
+      {
+        "nombre": "espacio porque en un hoyoi se te puede escapar absolutamente todo",
+        "archivo": "espacio porque en un hoyoi se te puede escapar absolutamente todo.mp3"
+      },
+      {
+        "nombre": "espacio prohibido refunfuñar",
+        "archivo": "espacio prohibido refunfuñar.mp3"
+      },
+      {
+        "nombre": "espacio que bonita maceta para sembrar mi chile",
+        "archivo": "espacio que bonita maceta para sembrar mi chile.mp3"
+      },
+      {
+        "nombre": "espacio que bonitas muchachitas matarilelireron",
+        "archivo": "espacio que bonitas muchachitas matarilelireron.mp3"
+      },
+      {
+        "nombre": "espacio que clase de referencias tan macuarras de ese wey",
+        "archivo": "espacio que clase de referencias tan macuarras de ese wey.mp3"
+      },
+      {
+        "nombre": "espacio que dejes de inhalar tinner",
+        "archivo": "espacio que dejes de inhalar tinner.mp3"
+      },
+      {
+        "nombre": "espacio que estreno solo las orejas",
+        "archivo": "espacio que estreno solo las orejas.mp3"
+      },
+      {
+        "nombre": "espacio que hermosos chicharrones tiene 2",
+        "archivo": "espacio que hermosos chicharrones tiene 2.mp3"
+      },
+      {
+        "nombre": "espacio que hermosos chicharrones tiene 3",
+        "archivo": "espacio que hermosos chicharrones tiene 3.mp3"
+      },
+      {
+        "nombre": "espacio que hermosos chicharrones tiene",
+        "archivo": "espacio que hermosos chicharrones tiene.mp3"
+      },
+      {
+        "nombre": "espacio que hueva",
+        "archivo": "espacio que hueva.mp3"
+      },
+      {
+        "nombre": "espacio que trabajen los pobres",
+        "archivo": "espacio que trabajen los pobres.mp3"
+      },
+      {
+        "nombre": "espacio quisisera ser mariachi",
+        "archivo": "espacio quisisera ser mariachi.mp3"
+      },
+      {
+        "nombre": "espacio quistes ovaricos 2",
+        "archivo": "espacio quistes ovaricos 2.mp3"
+      },
+      {
+        "nombre": "espacio saco conclusiones",
+        "archivo": "espacio saco conclusiones.mp3"
+      },
+      {
+        "nombre": "espacio se me hace sucio algo cochinon",
+        "archivo": "espacio se me hace sucio algo cochinon.mp3"
+      },
+      {
+        "nombre": "espacio se te quedo pegado el flotador",
+        "archivo": "espacio se te quedo pegado el flotador.mp3"
+      },
+      {
+        "nombre": "espacio si cierto",
+        "archivo": "espacio si cierto.mp3"
+      },
+      {
+        "nombre": "espacio son compadres y le bautizo el chiquito",
+        "archivo": "espacio son compadres y le bautizo el chiquito.mp3"
+      },
+      {
+        "nombre": "espacio su papa ya es grande",
+        "archivo": "espacio su papa ya es grande.mp3"
+      },
+      {
+        "nombre": "espacio te disparo unos en el centro",
+        "archivo": "espacio te disparo unos en el centro.mp3"
+      },
+      {
+        "nombre": "espacio telefonos en espacio deportivo",
+        "archivo": "espacio telefonos en espacio deportivo.mp3"
+      },
+      {
+        "nombre": "espacio tu ignorancia es infinita imbecil",
+        "archivo": "espacio tu ignorancia es infinita imbecil.mp3"
+      },
+      {
+        "nombre": "espacio un piquete de mitripin",
+        "archivo": "espacio un piquete de mitripin.mp3"
+      },
+      {
+        "nombre": "espacio una de almohada y otra de chupon",
+        "archivo": "espacio una de almohada y otra de chupon.mp3"
+      },
+      {
+        "nombre": "espacio vamonos me saludan a su hermana",
+        "archivo": "espacio vamonos me saludan a su hermana.mp3"
+      },
+      {
+        "nombre": "espacio vamonos me saludan a su jefa",
+        "archivo": "espacio vamonos me saludan a su jefa.mp3"
+      },
+      {
+        "nombre": "espacio vayanse al carajo buenas tardes",
+        "archivo": "espacio vayanse al carajo buenas tardes.mp3"
+      },
+      {
+        "nombre": "espacio verga nar a la seleccion",
+        "archivo": "espacio verga nar a la seleccion.mp3"
+      },
+      {
+        "nombre": "espacio vieja caliente",
+        "archivo": "espacio vieja caliente.mp3"
+      },
+      {
+        "nombre": "espacio vieja chismosa",
+        "archivo": "espacio vieja chismosa.mp3"
+      },
+      {
+        "nombre": "espacio vieja sabrosa",
+        "archivo": "espacio vieja sabrosa.mp3"
+      },
+      {
+        "nombre": "espacio viejo decrepito que no se le para",
+        "archivo": "espacio viejo decrepito que no se le para.mp3"
+      },
+      {
+        "nombre": "espacio viejo huevon",
+        "archivo": "espacio viejo huevon.mp3"
+      },
+      {
+        "nombre": "espacio viejo maldito",
+        "archivo": "espacio viejo maldito.mp3"
+      },
+      {
+        "nombre": "espacio viejo mayate",
+        "archivo": "espacio viejo mayate.mp3"
+      },
+      {
+        "nombre": "espacio viejo sabroso",
+        "archivo": "espacio viejo sabroso.mp3"
+      },
+      {
+        "nombre": "espacio viernes de manuela y palito ortega",
+        "archivo": "espacio viernes de manuela y palito ortega.mp3"
+      },
+      {
+        "nombre": "espacio viernes de palito ortega",
+        "archivo": "espacio viernes de palito ortega.mp3"
+      },
+      {
+        "nombre": "espacio viernes de quincena",
+        "archivo": "espacio viernes de quincena.mp3"
+      },
+      {
+        "nombre": "espacio viernes de vaquero vaquero vaquero",
+        "archivo": "espacio viernes de vaquero vaquero vaquero.mp3"
+      },
+      {
+        "nombre": "espacio y ahorita esta sintiendo la cruda",
+        "archivo": "espacio y ahorita esta sintiendo la cruda.mp3"
+      },
+      {
+        "nombre": "espacio y diganle que ya me invite de su empanada",
+        "archivo": "espacio y diganle que ya me invite de su empanada.mp3"
+      },
+      {
+        "nombre": "espacio y es que la neta a mi me da hueva",
+        "archivo": "espacio y es que la neta a mi me da hueva.mp3"
+      },
+      {
+        "nombre": "espacio ya no te la jales 2",
+        "archivo": "espacio ya no te la jales 2.mp3"
+      },
+      {
+        "nombre": "espacio ya no te la jales",
+        "archivo": "espacio ya no te la jales.mp3"
+      },
+      {
+        "nombre": "espacio yo lo reto a que venga y me lo sostenga",
+        "archivo": "espacio yo lo reto a que venga y me lo sostenga.mp3"
+      },
+      {
+        "nombre": "espacio yo no se si este wey es asi de estupido",
+        "archivo": "espacio yo no se si este wey es asi de estupido.mp3"
+      },
+      {
+        "nombre": "no sea mamuco",
+        "archivo": "no sea mamuco.mp3"
+      },
+      {
+        "nombre": "tonto mensoi papanatas baboso",
+        "archivo": "tonto mensoi papanatas baboso.mp3"
+      },
+      {
+        "nombre": "viejo reidiota_01",
+        "archivo": "viejo reidiota_01.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Jujutsu kaisen",
+    "audios": [
+      {
+        "nombre": "itadori vs mahito",
+        "archivo": "itadori vs mahito.mp3"
+      },
+      {
+        "nombre": "jujutsu acumulacion de deuda temporal",
+        "archivo": "jujutsu acumulacion de deuda temporal.mp3"
+      },
+      {
+        "nombre": "jujutsu chambeador explotado",
+        "archivo": "jujutsu chambeador explotado.mp3"
+      },
+      {
+        "nombre": "jujutsu comunicado sede echiceria hombre",
+        "archivo": "jujutsu comunicado sede echiceria hombre.mp3"
+      },
+      {
+        "nombre": "jujutsu comunicado sede echiceria",
+        "archivo": "jujutsu comunicado sede echiceria.mp3"
+      },
+      {
+        "nombre": "jujutsu echizo de proyeccion",
+        "archivo": "jujutsu echizo de proyeccion.mp3"
+      },
+      {
+        "nombre": "jujutsu ernia discal",
+        "archivo": "jujutsu ernia discal.mp3"
+      },
+      {
+        "nombre": "jujutsu flow momentaneo",
+        "archivo": "jujutsu flow momentaneo.mp3"
+      },
+      {
+        "nombre": "jujutsu hakari",
+        "archivo": "jujutsu hakari.mp3"
+      },
+      {
+        "nombre": "jujutsu la maldicion de grado especial mahito",
+        "archivo": "jujutsu la maldicion de grado especial mahito.mp3"
+      },
+      {
+        "nombre": "jujutsu para esto trabajo",
+        "archivo": "jujutsu para esto trabajo.mp3"
+      },
+      {
+        "nombre": "jujutsu seran testigos de las extraordinarias hazañas",
+        "archivo": "jujutsu seran testigos de las extraordinarias hazañas.mp3"
+      },
+      {
+        "nombre": "jujutsu tu problema real es tu mentalidad",
+        "archivo": "jujutsu tu problema real es tu mentalidad.mp3"
+      },
+      {
+        "nombre": "jujutsu ultima hora",
+        "archivo": "jujutsu ultima hora.mp3"
+      },
+      {
+        "nombre": "mi alumno esta observando tendre que lucirme un poco",
+        "archivo": "mi alumno esta observando tendre que lucirme un poco.mp3"
+      },
+      {
+        "nombre": "sukuna alto ahi",
+        "archivo": "sukuna alto ahi.mp3"
+      },
+      {
+        "nombre": "sukuna resultaste tener un alma muy mediocre",
+        "archivo": "sukuna resultaste tener un alma muy mediocre.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Loki",
+    "audios": [
+      {
+        "nombre": "aja ok esto es muy para ti",
+        "archivo": "aja ok esto es muy para ti.mp3"
+      },
+      {
+        "nombre": "bien echo eres mi favorito",
+        "archivo": "bien echo eres mi favorito.mp3"
+      },
+      {
+        "nombre": "hay chiquito en serio creiste que me quedaria esperando aquel que permanece",
+        "archivo": "hay chiquito en serio creiste que me quedaria esperando aquel que permanece.mp3"
+      },
+      {
+        "nombre": "lo se campeon pero el resultado de esta ecuacion permanece igual",
+        "archivo": "lo se campeon pero el resultado de esta ecuacion permanece igual.mp3"
+      },
+      {
+        "nombre": "loki cuanto tardaria en aprender todo lo que sabes",
+        "archivo": "loki cuanto tardaria en aprender todo lo que sabes.mp3"
+      },
+      {
+        "nombre": "loki no es la primera vez que conversamos o si",
+        "archivo": "loki no es la primera vez que conversamos o si.mp3"
+      },
+      {
+        "nombre": "loki todo momento de paz",
+        "archivo": "loki todo momento de paz.mp3"
+      },
+      {
+        "nombre": "loki y tu quien crees que te puso ese camino",
+        "archivo": "loki y tu quien crees que te puso ese camino.mp3"
+      },
+      {
+        "nombre": "loki yo tome las decisiones dificiles",
+        "archivo": "loki yo tome las decisiones dificiles.mp3"
+      },
+      {
+        "nombre": "no es la primera vez que conversamos o si",
+        "archivo": "no es la primera vez que conversamos o si.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Merolinco",
+    "audios": [
+      {
+        "nombre": "autentico tonico aceite de caguama",
+        "archivo": "autentico tonico aceite de caguama.mp3"
+      },
+      {
+        "nombre": "feria cobijas ya me pase",
+        "archivo": "feria cobijas ya me pase.mp3"
+      },
+      {
+        "nombre": "feria cobijas",
+        "archivo": "feria cobijas.mp3"
+      },
+      {
+        "nombre": "merolinco crema de carne de costilla de bacalao",
+        "archivo": "merolinco crema de carne de costilla de bacalao.mp3"
+      },
+      {
+        "nombre": "merolinco pomada de hueso de jicama",
+        "archivo": "merolinco pomada de hueso de jicama.mp3"
+      },
+      {
+        "nombre": "merolinco pomada de tepezcohuite",
+        "archivo": "merolinco pomada de tepezcohuite.mp3"
+      },
+      {
+        "nombre": "merolinco pomada de tepezcuite",
+        "archivo": "merolinco pomada de tepezcuite.mp3"
+      },
+      {
+        "nombre": "merolinco vivora de cascabel",
+        "archivo": "merolinco vivora de cascabel.mp3"
+      }
+    ]
+  },
+  {
     "nombre": "Morena",
     "audios": [
       {
@@ -495,6 +1206,1397 @@
       {
         "nombre": "shienbaum hombres lavar trastes",
         "archivo": "shienbaum hombres lavar trastes.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Navidad",
+    "audios": [
+      {
+        "nombre": "navidad belico",
+        "archivo": "navidad belico.mp3"
+      },
+      {
+        "nombre": "navidad como cuanto nos costara julion alvarez",
+        "archivo": "navidad como cuanto nos costara julion alvarez.mp3"
+      },
+      {
+        "nombre": "navidad el aguinaldo me lo voy a gastar en putas",
+        "archivo": "navidad el aguinaldo me lo voy a gastar en putas.mp3"
+      },
+      {
+        "nombre": "navidad eugenio hey deja eso",
+        "archivo": "navidad eugenio hey deja eso.mp3"
+      },
+      {
+        "nombre": "navidad fotos sin cuñadas",
+        "archivo": "navidad fotos sin cuñadas.mp3"
+      },
+      {
+        "nombre": "navidad intercambio de vergazos",
+        "archivo": "navidad intercambio de vergazos.mp3"
+      },
+      {
+        "nombre": "navidad intercambio joker",
+        "archivo": "navidad intercambio joker.mp3"
+      },
+      {
+        "nombre": "navidad intercambio zagar",
+        "archivo": "navidad intercambio zagar.mp3"
+      },
+      {
+        "nombre": "navidad los dientes de panfilo",
+        "archivo": "navidad los dientes de panfilo.mp3"
+      },
+      {
+        "nombre": "navidad nadamas hay que juntarnos los que si nos queremos",
+        "archivo": "navidad nadamas hay que juntarnos los que si nos queremos.mp3"
+      },
+      {
+        "nombre": "navidad ojote",
+        "archivo": "navidad ojote.mp3"
+      },
+      {
+        "nombre": "navidad para que tanto foco",
+        "archivo": "navidad para que tanto foco.mp3"
+      },
+      {
+        "nombre": "navidad que hacemos de cena",
+        "archivo": "navidad que hacemos de cena.mp3"
+      },
+      {
+        "nombre": "navidad que vamos a hacer con la pinche posada",
+        "archivo": "navidad que vamos a hacer con la pinche posada.mp3"
+      },
+      {
+        "nombre": "navidad quien puede al 20",
+        "archivo": "navidad quien puede al 20.mp3"
+      },
+      {
+        "nombre": "navidad radio teziutlan",
+        "archivo": "navidad radio teziutlan.mp3"
+      },
+      {
+        "nombre": "navidad se va hacer la posada",
+        "archivo": "navidad se va hacer la posada.mp3"
+      },
+      {
+        "nombre": "navidad solo los perros abandonados trabajan en navidad",
+        "archivo": "navidad solo los perros abandonados trabajan en navidad.mp3"
+      },
+      {
+        "nombre": "navidad trabajar 24 y 25",
+        "archivo": "navidad trabajar 24 y 25.mp3"
+      },
+      {
+        "nombre": "navidad tradicion de tomar",
+        "archivo": "navidad tradicion de tomar.mp3"
+      },
+      {
+        "nombre": "navidad tres tristes tigres",
+        "archivo": "navidad tres tristes tigres.mp3"
+      },
+      {
+        "nombre": "ya le hacia falta una madriza a mi tio",
+        "archivo": "ya le hacia falta una madriza a mi tio.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "One piece",
+    "audios": [
+      {
+        "nombre": "audio one piece misterio",
+        "archivo": "audio one piece misterio.mp3"
+      },
+      {
+        "nombre": "one piece cancion misterio 2",
+        "archivo": "one piece cancion misterio 2.mp3"
+      },
+      {
+        "nombre": "one piece discurso doctor hiruluk",
+        "archivo": "one piece discurso doctor hiruluk.mp3"
+      },
+      {
+        "nombre": "one piece lets battle full",
+        "archivo": "one piece lets battle full.mp3"
+      },
+      {
+        "nombre": "tiempo sin vernos migiwara",
+        "archivo": "tiempo sin vernos migiwara.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Rango",
+    "audios": [
+      {
+        "nombre": "esa es mas o menos la idea",
+        "archivo": "esa es mas o menos la idea.mp3"
+      },
+      {
+        "nombre": "escuchame con atencion patetico impostor este es mi pueblo ahora",
+        "archivo": "escuchame con atencion patetico impostor este es mi pueblo ahora.mp3"
+      },
+      {
+        "nombre": "estas personas creen tus pequeñas historias",
+        "archivo": "estas personas creen tus pequeñas historias.mp3"
+      },
+      {
+        "nombre": "este dia acaba de hacerse mas interesante",
+        "archivo": "este dia acaba de hacerse mas interesante.mp3"
+      },
+      {
+        "nombre": "habla mas alto no creo que tus amigos hayan escuchado",
+        "archivo": "habla mas alto no creo que tus amigos hayan escuchado.mp3"
+      },
+      {
+        "nombre": "o si no que hombrecito acaso me mataras",
+        "archivo": "o si no que hombrecito acaso me mataras.mp3"
+      },
+      {
+        "nombre": "pero nosostros sabemos que no va a ser asi",
+        "archivo": "pero nosostros sabemos que no va a ser asi.mp3"
+      },
+      {
+        "nombre": "porque no les muestras a tus amigos de lo que eres capaz",
+        "archivo": "porque no les muestras a tus amigos de lo que eres capaz.mp3"
+      },
+      {
+        "nombre": "si trabajamos juntos llegaremos a una solucion mutuamente benefica a nuestra situacion actual",
+        "archivo": "si trabajamos juntos llegaremos a una solucion mutuamente benefica a nuestra situacion actual.mp3"
+      },
+      {
+        "nombre": "Solo le mentiste a estas buenas personas solo eres un farsante y cobarde",
+        "archivo": "Solo le mentiste a estas buenas personas solo eres un farsante y cobarde.mp3"
+      },
+      {
+        "nombre": "tu no hiciste una sola de esas cosas que dijiste verdad",
+        "archivo": "tu no hiciste una sola de esas cosas que dijiste verdad.mp3"
+      },
+      {
+        "nombre": "una bala ahora me quito el sombrero una leyenda frente a otra",
+        "archivo": "una bala ahora me quito el sombrero una leyenda frente a otra.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Ready",
+    "audios": [
+      {
+        "nombre": "espera crei que estabas bromeando eso nos va a matar a todos tengo 10 años de cosas en mi inventario",
+        "archivo": "espera crei que estabas bromeando eso nos va a matar a todos tengo 10 años de cosas en mi inventario.mp3"
+      },
+      {
+        "nombre": "oye no me voy a morir asi si eso es de camperos ni siquiera saber activar un orbe",
+        "archivo": "oye no me voy a morir asi si eso es de camperos ni siquiera saber activar un orbe.mp3"
+      },
+      {
+        "nombre": "quien yo no el",
+        "archivo": "quien yo no el.mp3"
+      },
+      {
+        "nombre": "ready activacion orbe de osbox",
+        "archivo": "ready activacion orbe de osbox.mp3"
+      },
+      {
+        "nombre": "ready cubo de zemekis",
+        "archivo": "ready cubo de zemekis.mp3"
+      },
+      {
+        "nombre": "ready el es famoso por hacer modificaciones",
+        "archivo": "ready el es famoso por hacer modificaciones.mp3"
+      },
+      {
+        "nombre": "ready estas muy cyberenamorado de esa chica",
+        "archivo": "ready estas muy cyberenamorado de esa chica.mp3"
+      },
+      {
+        "nombre": "ready favoritos halliday",
+        "archivo": "ready favoritos halliday.mp3"
+      },
+      {
+        "nombre": "ready gracias por la reparacion mi amigo",
+        "archivo": "ready gracias por la reparacion mi amigo.mp3"
+      },
+      {
+        "nombre": "ready orbe de osbox",
+        "archivo": "ready orbe de osbox.mp3"
+      },
+      {
+        "nombre": "ready se pone nervioso cuando hay chicas bonitas",
+        "archivo": "ready se pone nervioso cuando hay chicas bonitas.mp3"
+      },
+      {
+        "nombre": "ready te apuesto todas mis monedas",
+        "archivo": "ready te apuesto todas mis monedas.mp3"
+      },
+      {
+        "nombre": "ready te saludare desde la meta mcfly",
+        "archivo": "ready te saludare desde la meta mcfly.mp3"
+      },
+      {
+        "nombre": "ready ya esta como nueva",
+        "archivo": "ready ya esta como nueva.mp3"
+      },
+      {
+        "nombre": "ready ya ya ya llega rapido",
+        "archivo": "ready ya ya ya llega rapido.mp3"
+      },
+      {
+        "nombre": "ready yo no entro a clanes",
+        "archivo": "ready yo no entro a clanes.mp3"
+      },
+      {
+        "nombre": "te digo una cosa me estoy haciendo del baño de la impresion",
+        "archivo": "te digo una cosa me estoy haciendo del baño de la impresion.mp3"
+      },
+      {
+        "nombre": "te doy 50000000a tu cuenta justo ahora",
+        "archivo": "te doy 50000000a tu cuenta justo ahora.mp3"
+      },
+      {
+        "nombre": "una vida extra gracias curador",
+        "archivo": "una vida extra gracias curador.mp3"
+      },
+      {
+        "nombre": "y yo porque querria hacer eso",
+        "archivo": "y yo porque querria hacer eso.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Risa",
+    "audios": [
+      {
+        "nombre": "riete poli",
+        "archivo": "riete poli.mp3"
+      },
+      {
+        "nombre": "risa a ala verga full",
+        "archivo": "risa a ala verga full.mp3"
+      },
+      {
+        "nombre": "risa a la verga",
+        "archivo": "risa a la verga.mp3"
+      },
+      {
+        "nombre": "risa estupido",
+        "archivo": "risa estupido.mp3"
+      },
+      {
+        "nombre": "risa homelander",
+        "archivo": "risa homelander.mp3"
+      },
+      {
+        "nombre": "risa homero simpson",
+        "archivo": "risa homero simpson.mp3"
+      },
+      {
+        "nombre": "risa joker2",
+        "archivo": "risa joker2.mp3"
+      },
+      {
+        "nombre": "risa no creo",
+        "archivo": "risa no creo.mp3"
+      },
+      {
+        "nombre": "risa o de que me estaba riendo",
+        "archivo": "risa o de que me estaba riendo.mp3"
+      },
+      {
+        "nombre": "risa vegeta",
+        "archivo": "risa vegeta.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Sangre por sangre",
+    "audios": [
+      {
+        "nombre": "blood ahora si somos carnales hasta la muerte",
+        "archivo": "blood ahora si somos carnales hasta la muerte.mp3"
+      },
+      {
+        "nombre": "blood cacaraquea",
+        "archivo": "blood cacaraquea.mp3"
+      },
+      {
+        "nombre": "blood callate el hocico ese",
+        "archivo": "blood callate el hocico ese.mp3"
+      },
+      {
+        "nombre": "blood calmantes montes ese ok",
+        "archivo": "blood calmantes montes ese ok.mp3"
+      },
+      {
+        "nombre": "blood chale solo comparto mi cuarto con una vieja",
+        "archivo": "blood chale solo comparto mi cuarto con una vieja.mp3"
+      },
+      {
+        "nombre": "blood esta de aquellas tu mamasita homs",
+        "archivo": "blood esta de aquellas tu mamasita homs.mp3"
+      },
+      {
+        "nombre": "blood ey estuvo suave como te descontaste a esos putos",
+        "archivo": "blood ey estuvo suave como te descontaste a esos putos.mp3"
+      },
+      {
+        "nombre": "blood hdspm men",
+        "archivo": "blood hdspm men.mp3"
+      },
+      {
+        "nombre": "blood in blood tu no te puedes perdonar",
+        "archivo": "blood in blood tu no te puedes perdonar.mp3"
+      },
+      {
+        "nombre": "blood mañana es domingo pues no van a ir a misa pendejo",
+        "archivo": "blood mañana es domingo pues no van a ir a misa pendejo.mp3"
+      },
+      {
+        "nombre": "blood me gusta el campo ese",
+        "archivo": "blood me gusta el campo ese.mp3"
+      },
+      {
+        "nombre": "blood para mi jefito salud",
+        "archivo": "blood para mi jefito salud.mp3"
+      },
+      {
+        "nombre": "blood que paso ese dijiste que nunca hibas a volver",
+        "archivo": "blood que paso ese dijiste que nunca hibas a volver.mp3"
+      },
+      {
+        "nombre": "blood sabes que mr chale tu no eres el gallo aqui",
+        "archivo": "blood sabes que mr chale tu no eres el gallo aqui.mp3"
+      },
+      {
+        "nombre": "blood si no tuvierera esa placa veriamos quien es mas chingon",
+        "archivo": "blood si no tuvierera esa placa veriamos quien es mas chingon.mp3"
+      },
+      {
+        "nombre": "blood wachen el paisaje homies me voy a hacer un chante de poca madre",
+        "archivo": "blood wachen el paisaje homies me voy a hacer un chante de poca madre.mp3"
+      },
+      {
+        "nombre": "blood y esa ranfla quema o que ese chale es de un cliente no la podemos tocar",
+        "archivo": "blood y esa ranfla quema o que ese chale es de un cliente no la podemos tocar.mp3"
+      },
+      {
+        "nombre": "sangre por sangre foto",
+        "archivo": "sangre por sangre foto.mp3"
+      },
+      {
+        "nombre": "sangre por sangre oye pendejo estoy en mi hora de lunch",
+        "archivo": "sangre por sangre oye pendejo estoy en mi hora de lunch.mp3"
+      },
+      {
+        "nombre": "sangre x sangre cuando no esperas nada y obtienes todo",
+        "archivo": "sangre x sangre cuando no esperas nada y obtienes todo.mp3"
+      },
+      {
+        "nombre": "sangre x sangre tu me las vas a pagar un dia de estos gringo",
+        "archivo": "sangre x sangre tu me las vas a pagar un dia de estos gringo.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Simpsons",
+    "audios": [
+      {
+        "nombre": "bart eso tuvo que doler",
+        "archivo": "bart eso tuvo que doler.mp3"
+      },
+      {
+        "nombre": "caramba esta maquina esta mas arreglada que una domestica en domingo homero simpson",
+        "archivo": "caramba esta maquina esta mas arreglada que una domestica en domingo homero simpson.mp3"
+      },
+      {
+        "nombre": "el coco simpsons",
+        "archivo": "el coco simpsons.mp3"
+      },
+      {
+        "nombre": "el fantasma que nunca miente",
+        "archivo": "el fantasma que nunca miente.mp3"
+      },
+      {
+        "nombre": "es mi primer dia homero",
+        "archivo": "es mi primer dia homero.mp3"
+      },
+      {
+        "nombre": "ha fracasado en todo lo que ha intentado",
+        "archivo": "ha fracasado en todo lo que ha intentado.mp3"
+      },
+      {
+        "nombre": "homero anoche necesitaba deshagorme con alguien",
+        "archivo": "homero anoche necesitaba deshagorme con alguien.mp3"
+      },
+      {
+        "nombre": "homero atencion porfavor esta a punto de hacer algo estupido",
+        "archivo": "homero atencion porfavor esta a punto de hacer algo estupido.mp3"
+      },
+      {
+        "nombre": "homero callanse ya maldita sea dejen dormir al projimo",
+        "archivo": "homero callanse ya maldita sea dejen dormir al projimo.mp3"
+      },
+      {
+        "nombre": "homero cerveza",
+        "archivo": "homero cerveza.mp3"
+      },
+      {
+        "nombre": "homero compumundo corto",
+        "archivo": "homero compumundo corto.mp3"
+      },
+      {
+        "nombre": "homero compumundo hipermegared",
+        "archivo": "homero compumundo hipermegared.mp3"
+      },
+      {
+        "nombre": "homero concurso maqueta",
+        "archivo": "homero concurso maqueta.mp3"
+      },
+      {
+        "nombre": "homero donde esta mi dinero",
+        "archivo": "homero donde esta mi dinero.mp3"
+      },
+      {
+        "nombre": "homero educacion",
+        "archivo": "homero educacion.mp3"
+      },
+      {
+        "nombre": "homero el lado magico de la felicidad",
+        "archivo": "homero el lado magico de la felicidad.mp3"
+      },
+      {
+        "nombre": "homero entonces buenas noches",
+        "archivo": "homero entonces buenas noches.mp3"
+      },
+      {
+        "nombre": "homero es lo mas estupido que he leido",
+        "archivo": "homero es lo mas estupido que he leido.mp3"
+      },
+      {
+        "nombre": "homero es miercoles",
+        "archivo": "homero es miercoles.mp3"
+      },
+      {
+        "nombre": "homero final trizte o feliz",
+        "archivo": "homero final trizte o feliz.mp3"
+      },
+      {
+        "nombre": "homero lamento decepcionarlos caballeros",
+        "archivo": "homero lamento decepcionarlos caballeros.mp3"
+      },
+      {
+        "nombre": "homero maldito pelon te voy a partir la",
+        "archivo": "homero maldito pelon te voy a partir la.mp3"
+      },
+      {
+        "nombre": "homero momento que soy lento",
+        "archivo": "homero momento que soy lento.mp3"
+      },
+      {
+        "nombre": "homero no esta mama",
+        "archivo": "homero no esta mama.mp3"
+      },
+      {
+        "nombre": "homero para iniciar presiona una tecla cualquiera",
+        "archivo": "homero para iniciar presiona una tecla cualquiera.mp3"
+      },
+      {
+        "nombre": "homero se me olvido",
+        "archivo": "homero se me olvido.mp3"
+      },
+      {
+        "nombre": "homero trabajo muy duro como un esclavo",
+        "archivo": "homero trabajo muy duro como un esclavo.mp3"
+      },
+      {
+        "nombre": "homero ultima opartunidad",
+        "archivo": "homero ultima opartunidad.mp3"
+      },
+      {
+        "nombre": "homero ya se que oyes mis pensamientos",
+        "archivo": "homero ya se que oyes mis pensamientos.mp3"
+      },
+      {
+        "nombre": "porque no anotas los nombres trae bolsas de plastico como zapatos",
+        "archivo": "porque no anotas los nombres trae bolsas de plastico como zapatos.mp3"
+      },
+      {
+        "nombre": "prohibido ver fotos",
+        "archivo": "prohibido ver fotos.mp3"
+      },
+      {
+        "nombre": "si debo bajar algunos kilitos y a veces hago alguna tonteria",
+        "archivo": "si debo bajar algunos kilitos y a veces hago alguna tonteria.mp3"
+      },
+      {
+        "nombre": "simpson aplastarlo como a un insecto",
+        "archivo": "simpson aplastarlo como a un insecto.mp3"
+      },
+      {
+        "nombre": "simpsons anti mentiras",
+        "archivo": "simpsons anti mentiras.mp3"
+      },
+      {
+        "nombre": "simpsons casto",
+        "archivo": "simpsons casto.mp3"
+      },
+      {
+        "nombre": "simpsons claro puedo prestarte lo que quieras",
+        "archivo": "simpsons claro puedo prestarte lo que quieras.mp3"
+      },
+      {
+        "nombre": "simpsons cumple homero",
+        "archivo": "simpsons cumple homero.mp3"
+      },
+      {
+        "nombre": "simpsons discutimos quien te quiere mas",
+        "archivo": "simpsons discutimos quien te quiere mas.mp3"
+      },
+      {
+        "nombre": "simpsons habla bien idiota",
+        "archivo": "simpsons habla bien idiota.mp3"
+      },
+      {
+        "nombre": "simpsons llegas tarde te descontare",
+        "archivo": "simpsons llegas tarde te descontare.mp3"
+      },
+      {
+        "nombre": "simpsons matenlo",
+        "archivo": "simpsons matenlo.mp3"
+      },
+      {
+        "nombre": "simpsons nadie me cree",
+        "archivo": "simpsons nadie me cree.mp3"
+      },
+      {
+        "nombre": "simpsons no tenemos que ser enemigos homero",
+        "archivo": "simpsons no tenemos que ser enemigos homero.mp3"
+      },
+      {
+        "nombre": "simpsons piedra papel o tijera",
+        "archivo": "simpsons piedra papel o tijera.mp3"
+      },
+      {
+        "nombre": "simpsons puedo prestarte limpio",
+        "archivo": "simpsons puedo prestarte limpio.mp3"
+      },
+      {
+        "nombre": "simpsons que no vea que hui",
+        "archivo": "simpsons que no vea que hui.mp3"
+      },
+      {
+        "nombre": "simpsons sere breve y directo full",
+        "archivo": "simpsons sere breve y directo full.mp3"
+      },
+      {
+        "nombre": "simpsons sexy niños",
+        "archivo": "simpsons sexy niños.mp3"
+      },
+      {
+        "nombre": "simpsons sobornar a un jurado",
+        "archivo": "simpsons sobornar a un jurado.mp3"
+      },
+      {
+        "nombre": "simpsons todos estan contra ti bart",
+        "archivo": "simpsons todos estan contra ti bart.mp3"
+      },
+      {
+        "nombre": "simpsons trabajen mas adios",
+        "archivo": "simpsons trabajen mas adios.mp3"
+      },
+      {
+        "nombre": "simpsons vaya paso de inmundamente rico a solo inmundo",
+        "archivo": "simpsons vaya paso de inmundamente rico a solo inmundo.mp3"
+      },
+      {
+        "nombre": "simpsons vidrio a prueba de balas",
+        "archivo": "simpsons vidrio a prueba de balas.mp3"
+      },
+      {
+        "nombre": "simpsons zoyla cerda",
+        "archivo": "simpsons zoyla cerda.mp3"
+      },
+      {
+        "nombre": "sr berns sere breve y directo triunfar en los negocios",
+        "archivo": "sr berns sere breve y directo triunfar en los negocios.mp3"
+      },
+      {
+        "nombre": "una de las cosas mas idiotas y locas que he escuchado en mi vida",
+        "archivo": "una de las cosas mas idiotas y locas que he escuchado en mi vida.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Spiderman",
+    "audios": [
+      {
+        "nombre": "jameson sientate damelas",
+        "archivo": "jameson sientate damelas.mp3"
+      },
+      {
+        "nombre": "jameson son basura mega basura",
+        "archivo": "jameson son basura mega basura.mp3"
+      },
+      {
+        "nombre": "jameson tu saca fotos yo encabezados",
+        "archivo": "jameson tu saca fotos yo encabezados.mp3"
+      },
+      {
+        "nombre": "mi nombre es miguel ohara soy el unico spiderman de esta dimension",
+        "archivo": "mi nombre es miguel ohara soy el unico spiderman de esta dimension.mp3"
+      },
+      {
+        "nombre": "miles conoci a gente asombrosa",
+        "archivo": "miles conoci a gente asombrosa.mp3"
+      },
+      {
+        "nombre": "pero a pesar de todo sigo amando ser spiderman",
+        "archivo": "pero a pesar de todo sigo amando ser spiderman.mp3"
+      },
+      {
+        "nombre": "spider man ver que un heroe cae y muere en una hazaña",
+        "archivo": "spider man ver que un heroe cae y muere en una hazaña.mp3"
+      },
+      {
+        "nombre": "spiderman 2099 layla podrias mandar refuerzos",
+        "archivo": "spiderman 2099 layla podrias mandar refuerzos.mp3"
+      },
+      {
+        "nombre": "spiderman 2099 no siempre me gusta lo que hago",
+        "archivo": "spiderman 2099 no siempre me gusta lo que hago.mp3"
+      },
+      {
+        "nombre": "spiderman contraseña",
+        "archivo": "spiderman contraseña.mp3"
+      },
+      {
+        "nombre": "spiderman esto es de rutina",
+        "archivo": "spiderman esto es de rutina.mp3"
+      },
+      {
+        "nombre": "spiderman guber",
+        "archivo": "spiderman guber.mp3"
+      },
+      {
+        "nombre": "spiderman ha muerto",
+        "archivo": "spiderman ha muerto.mp3"
+      },
+      {
+        "nombre": "spiderman haber hagamos esto una ultima vez",
+        "archivo": "spiderman haber hagamos esto una ultima vez.mp3"
+      },
+      {
+        "nombre": "spiderman hola dios aqui peter parker",
+        "archivo": "spiderman hola dios aqui peter parker.mp3"
+      },
+      {
+        "nombre": "spiderman intro homecomming",
+        "archivo": "spiderman intro homecomming.mp3"
+      },
+      {
+        "nombre": "spiderman lo peor es que ya perdi la cuenta de cuantas veces me levante",
+        "archivo": "spiderman lo peor es que ya perdi la cuenta de cuantas veces me levante.mp3"
+      },
+      {
+        "nombre": "spiderman los adolescentes son de lo peor",
+        "archivo": "spiderman los adolescentes son de lo peor.mp3"
+      },
+      {
+        "nombre": "spiderman no te vayas",
+        "archivo": "spiderman no te vayas.mp3"
+      },
+      {
+        "nombre": "spiderman o todos van a morir",
+        "archivo": "spiderman o todos van a morir.mp3"
+      },
+      {
+        "nombre": "spiderman puedes salir a chambear",
+        "archivo": "spiderman puedes salir a chambear.mp3"
+      },
+      {
+        "nombre": "spiderman que haria yo si fuera yo",
+        "archivo": "spiderman que haria yo si fuera yo.mp3"
+      },
+      {
+        "nombre": "spiderman todos tenemos poderes",
+        "archivo": "spiderman todos tenemos poderes.mp3"
+      },
+      {
+        "nombre": "spiderman tragedia caos y las calamidades",
+        "archivo": "spiderman tragedia caos y las calamidades.mp3"
+      },
+      {
+        "nombre": "spiderman yo perdi a gwen",
+        "archivo": "spiderman yo perdi a gwen.mp3"
+      },
+      {
+        "nombre": "trato de tener una conversacion seria con adultos spiderman 2099",
+        "archivo": "trato de tener una conversacion seria con adultos spiderman 2099.mp3"
+      },
+      {
+        "nombre": "tu no ya tuve suficiente de ti spiderman 2099",
+        "archivo": "tu no ya tuve suficiente de ti spiderman 2099.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Stallone",
+    "audios": [
+      {
+        "nombre": "cuando lllego el momento de que fueras un ombre y enfretar al mundo lo hicistemp3",
+        "archivo": "cuando lllego el momento de que fueras un ombre y enfretar al mundo lo hicistemp3.mp3"
+      },
+      {
+        "nombre": "el mundo no es un arcoiris y nubes rosas es un mundo malo",
+        "archivo": "el mundo no es un arcoiris y nubes rosas es un mundo malo.mp3"
+      },
+      {
+        "nombre": "rambo lider llamando a cuervo",
+        "archivo": "rambo lider llamando a cuervo.mp3"
+      },
+      {
+        "nombre": "rambo yo lo reclute",
+        "archivo": "rambo yo lo reclute.mp3"
+      },
+      {
+        "nombre": "un hombre que es el mejor con pistola cuchillos sus manos",
+        "archivo": "un hombre que es el mejor con pistola cuchillos sus manos.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Star wars",
+    "audios": [
+      {
+        "nombre": "Discurso del General Hux",
+        "archivo": "Discurso del General Hux.mp3"
+      },
+      {
+        "nombre": "ejecute la orden 66",
+        "archivo": "ejecute la orden 66.mp3"
+      },
+      {
+        "nombre": "star wars olvide las formalidades comandante",
+        "archivo": "star wars olvide las formalidades comandante.mp3"
+      },
+      {
+        "nombre": "star wars tu eras el elegido",
+        "archivo": "star wars tu eras el elegido.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Tanya",
+    "audios": [
+      {
+        "nombre": "civi ada 08 no los escuho pierdo conexion",
+        "archivo": "civi ada 08 no los escuho pierdo conexion.mp3"
+      },
+      {
+        "nombre": "permiso para retirada",
+        "archivo": "permiso para retirada.mp3"
+      },
+      {
+        "nombre": "tanya ada 08 entendido",
+        "archivo": "tanya ada 08 entendido.mp3"
+      },
+      {
+        "nombre": "tanya coordenadas listas",
+        "archivo": "tanya coordenadas listas.mp3"
+      },
+      {
+        "nombre": "tanya en combate enfrento al enemigo",
+        "archivo": "tanya en combate enfrento al enemigo.mp3"
+      },
+      {
+        "nombre": "tanya entendido inicie tacticas de estancamiento",
+        "archivo": "tanya entendido inicie tacticas de estancamiento.mp3"
+      },
+      {
+        "nombre": "tanya escuchen violaron el teritorio del imperio",
+        "archivo": "tanya escuchen violaron el teritorio del imperio.mp3"
+      },
+      {
+        "nombre": "tanya impacto confirmado",
+        "archivo": "tanya impacto confirmado.mp3"
+      },
+      {
+        "nombre": "tanya iniciando aproximacion de bombardero",
+        "archivo": "tanya iniciando aproximacion de bombardero.mp3"
+      },
+      {
+        "nombre": "tanya inicie mision de observacion",
+        "archivo": "tanya inicie mision de observacion.mp3"
+      },
+      {
+        "nombre": "tanya inicien mision de intercepcion antiaerea",
+        "archivo": "tanya inicien mision de intercepcion antiaerea.mp3"
+      },
+      {
+        "nombre": "tanya la infanteria enemiga empieza a rendirse",
+        "archivo": "tanya la infanteria enemiga empieza a rendirse.mp3"
+      },
+      {
+        "nombre": "tanya mayor del batallon de magos 46",
+        "archivo": "tanya mayor del batallon de magos 46.mp3"
+      },
+      {
+        "nombre": "tanya mayor tania señor lamento no haber llegado antes",
+        "archivo": "tanya mayor tania señor lamento no haber llegado antes.mp3"
+      },
+      {
+        "nombre": "tanya no entendi repitan porfavor",
+        "archivo": "tanya no entendi repitan porfavor.mp3"
+      },
+      {
+        "nombre": "tanya no hay un mago mas confiable que ella",
+        "archivo": "tanya no hay un mago mas confiable que ella.mp3"
+      },
+      {
+        "nombre": "tanya nunca espere que mi primera mision fuera tan facil",
+        "archivo": "tanya nunca espere que mi primera mision fuera tan facil.mp3"
+      },
+      {
+        "nombre": "tanya onda expansiva creada con magia a maxima presion",
+        "archivo": "tanya onda expansiva creada con magia a maxima presion.mp3"
+      },
+      {
+        "nombre": "tanya permiso no concedido retrase al enemigo",
+        "archivo": "tanya permiso no concedido retrase al enemigo.mp3"
+      },
+      {
+        "nombre": "tanya proceda a patrulla de la linea 2",
+        "archivo": "tanya proceda a patrulla de la linea 2.mp3"
+      },
+      {
+        "nombre": "tanya reporte su posicion",
+        "archivo": "tanya reporte su posicion.mp3"
+      },
+      {
+        "nombre": "tanya señal de calor enemigos detectados",
+        "archivo": "tanya señal de calor enemigos detectados.mp3"
+      },
+      {
+        "nombre": "tanya señor detecto una gran señal",
+        "archivo": "tanya señor detecto una gran señal.mp3"
+      },
+      {
+        "nombre": "tanya te dare plomo para que juegues",
+        "archivo": "tanya te dare plomo para que juegues.mp3"
+      },
+      {
+        "nombre": "tanya ya no son una bola de inutiles",
+        "archivo": "tanya ya no son una bola de inutiles.mp3"
+      },
+      {
+        "nombre": "tanya zona de combate alfa bloque 8",
+        "archivo": "tanya zona de combate alfa bloque 8.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Temach",
+    "audios": [
+      {
+        "nombre": "alguien que siempre te va a valorar es el cabron del espejo",
+        "archivo": "alguien que siempre te va a valorar es el cabron del espejo.mp3"
+      },
+      {
+        "nombre": "mandale un mensaje a tu compa has mejorado",
+        "archivo": "mandale un mensaje a tu compa has mejorado.mp3"
+      },
+      {
+        "nombre": "temach  home depot",
+        "archivo": "temach  home depot.mp3"
+      },
+      {
+        "nombre": "temach a huevo me cumpli",
+        "archivo": "temach a huevo me cumpli.mp3"
+      },
+      {
+        "nombre": "temach adaptate",
+        "archivo": "temach adaptate.mp3"
+      },
+      {
+        "nombre": "temach agradezca mi compa tener mucho jale es la bendicion",
+        "archivo": "temach agradezca mi compa tener mucho jale es la bendicion.mp3"
+      },
+      {
+        "nombre": "temach agradezcanse ustedes",
+        "archivo": "temach agradezcanse ustedes.mp3"
+      },
+      {
+        "nombre": "temach busca una antiguita mi compa",
+        "archivo": "temach busca una antiguita mi compa.mp3"
+      },
+      {
+        "nombre": "temach cuando tu le exiges a tu cuerpo",
+        "archivo": "temach cuando tu le exiges a tu cuerpo.mp3"
+      },
+      {
+        "nombre": "temach deje de andar con las piojosas",
+        "archivo": "temach deje de andar con las piojosas.mp3"
+      },
+      {
+        "nombre": "temach del suelo no pasas",
+        "archivo": "temach del suelo no pasas.mp3"
+      },
+      {
+        "nombre": "temach derecho a ver los hijos",
+        "archivo": "temach derecho a ver los hijos.mp3"
+      },
+      {
+        "nombre": "temach el cabron del espejo",
+        "archivo": "temach el cabron del espejo.mp3"
+      },
+      {
+        "nombre": "temach el que no falla no aprende",
+        "archivo": "temach el que no falla no aprende.mp3"
+      },
+      {
+        "nombre": "temach elijo sentirme orgulloso",
+        "archivo": "temach elijo sentirme orgulloso.mp3"
+      },
+      {
+        "nombre": "temach ella ya te dijo que no te quiere",
+        "archivo": "temach ella ya te dijo que no te quiere.mp3"
+      },
+      {
+        "nombre": "temach escucha trabajo",
+        "archivo": "temach escucha trabajo.mp3"
+      },
+      {
+        "nombre": "temach hagan cosas solos",
+        "archivo": "temach hagan cosas solos.mp3"
+      },
+      {
+        "nombre": "temach hay que echarle 15 horas para ganar",
+        "archivo": "temach hay que echarle 15 horas para ganar.mp3"
+      },
+      {
+        "nombre": "temach haz lo que tu papa no hizo",
+        "archivo": "temach haz lo que tu papa no hizo.mp3"
+      },
+      {
+        "nombre": "temach la gente no quiere lo mejor para ti",
+        "archivo": "temach la gente no quiere lo mejor para ti.mp3"
+      },
+      {
+        "nombre": "temach la vida tiene 100 rounds",
+        "archivo": "temach la vida tiene 100 rounds.mp3"
+      },
+      {
+        "nombre": "temach lider",
+        "archivo": "temach lider.mp3"
+      },
+      {
+        "nombre": "temach los hombres que tienen el pito chiquito regalan flores",
+        "archivo": "temach los hombres que tienen el pito chiquito regalan flores.mp3"
+      },
+      {
+        "nombre": "temach los hombres se portan como si fueran sus hijos",
+        "archivo": "temach los hombres se portan como si fueran sus hijos.mp3"
+      },
+      {
+        "nombre": "temach mañana",
+        "archivo": "temach mañana.mp3"
+      },
+      {
+        "nombre": "temach me rio porque si no lloro",
+        "archivo": "temach me rio porque si no lloro.mp3"
+      },
+      {
+        "nombre": "temach mi compa lo esta logrando",
+        "archivo": "temach mi compa lo esta logrando.mp3"
+      },
+      {
+        "nombre": "temach mi vida es mejor estoy feliz tengo proposito",
+        "archivo": "temach mi vida es mejor estoy feliz tengo proposito.mp3"
+      },
+      {
+        "nombre": "temach mi yo del futuro",
+        "archivo": "temach mi yo del futuro.mp3"
+      },
+      {
+        "nombre": "temach navidad regalate algo a ti cabron",
+        "archivo": "temach navidad regalate algo a ti cabron.mp3"
+      },
+      {
+        "nombre": "temach no se enseña la cartera",
+        "archivo": "temach no se enseña la cartera.mp3"
+      },
+      {
+        "nombre": "temach nunca les vas a pagar todo a tus padres",
+        "archivo": "temach nunca les vas a pagar todo a tus padres.mp3"
+      },
+      {
+        "nombre": "temach nunca mas ya pasaste lo peor",
+        "archivo": "temach nunca mas ya pasaste lo peor.mp3"
+      },
+      {
+        "nombre": "temach orale puto vamos a darle",
+        "archivo": "temach orale puto vamos a darle.mp3"
+      },
+      {
+        "nombre": "temach para eso es el dinero mi compa",
+        "archivo": "temach para eso es el dinero mi compa.mp3"
+      },
+      {
+        "nombre": "temach probar envidia",
+        "archivo": "temach probar envidia.mp3"
+      },
+      {
+        "nombre": "temach que descansen los que ya lo lograron",
+        "archivo": "temach que descansen los que ya lo lograron.mp3"
+      },
+      {
+        "nombre": "temach quien le dijo que los hombres duermen mi compa",
+        "archivo": "temach quien le dijo que los hombres duermen mi compa.mp3"
+      },
+      {
+        "nombre": "temach se bien verga en tu trabajo",
+        "archivo": "temach se bien verga en tu trabajo.mp3"
+      },
+      {
+        "nombre": "temach se tiene lo que se trabaja",
+        "archivo": "temach se tiene lo que se trabaja.mp3"
+      },
+      {
+        "nombre": "temach ser inteligente no es lo mismo que tener estudios",
+        "archivo": "temach ser inteligente no es lo mismo que tener estudios.mp3"
+      },
+      {
+        "nombre": "temach si dejas de comprar alcohol ya no tienes amigos",
+        "archivo": "temach si dejas de comprar alcohol ya no tienes amigos.mp3"
+      },
+      {
+        "nombre": "temach te van a reclamar que has cambiado que te has vuelto egoista",
+        "archivo": "temach te van a reclamar que has cambiado que te has vuelto egoista.mp3"
+      },
+      {
+        "nombre": "temach todas las decisiones tienen consecuencias",
+        "archivo": "temach todas las decisiones tienen consecuencias.mp3"
+      },
+      {
+        "nombre": "temach validacion de afuera",
+        "archivo": "temach validacion de afuera.mp3"
+      },
+      {
+        "nombre": "temach vas bien mi compa",
+        "archivo": "temach vas bien mi compa.mp3"
+      },
+      {
+        "nombre": "temach ya te dijeron que te vayas cabron",
+        "archivo": "temach ya te dijeron que te vayas cabron.mp3"
+      },
+      {
+        "nombre": "tu trabajo te respalda temach",
+        "archivo": "tu trabajo te respalda temach.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Tenet",
+    "audios": [
+      {
+        "nombre": "tenet 9 juegos de los materiales mas vigilados en la historia del mundo",
+        "archivo": "tenet 9 juegos de los materiales mas vigilados en la historia del mundo.mp3"
+      },
+      {
+        "nombre": "tenet alguien las pruduce en el futuro lugo nos las envian aqui",
+        "archivo": "tenet alguien las pruduce en el futuro lugo nos las envian aqui.mp3"
+      },
+      {
+        "nombre": "tenet bueno esa parte es algo dramatica",
+        "archivo": "tenet bueno esa parte es algo dramatica.mp3"
+      },
+      {
+        "nombre": "tenet cambie de direccion vi que necesitaban ayuda",
+        "archivo": "tenet cambie de direccion vi que necesitaban ayuda.mp3"
+      },
+      {
+        "nombre": "tenet claro justo a eso me referia",
+        "archivo": "tenet claro justo a eso me referia.mp3"
+      },
+      {
+        "nombre": "tenet conocimiento repartido",
+        "archivo": "tenet conocimiento repartido.mp3"
+      },
+      {
+        "nombre": "tenet crearan una pinza temporal",
+        "archivo": "tenet crearan una pinza temporal.mp3"
+      },
+      {
+        "nombre": "tenet crees que eres el unico capaz de salvar al mundo",
+        "archivo": "tenet crees que eres el unico capaz de salvar al mundo.mp3"
+      },
+      {
+        "nombre": "tenet crei que aqui averiguaria que hacemos",
+        "archivo": "tenet crei que aqui averiguaria que hacemos.mp3"
+      },
+      {
+        "nombre": "tenet desarrolla un metodo para acabar con el mundo",
+        "archivo": "tenet desarrolla un metodo para acabar con el mundo.mp3"
+      },
+      {
+        "nombre": "tenet ejecutan un movimiento de pinza temporal",
+        "archivo": "tenet ejecutan un movimiento de pinza temporal.mp3"
+      },
+      {
+        "nombre": "tenet el sorprendido fui yo",
+        "archivo": "tenet el sorprendido fui yo.mp3"
+      },
+      {
+        "nombre": "tenet empiezas a ver de otra manera el mundo",
+        "archivo": "tenet empiezas a ver de otra manera el mundo.mp3"
+      },
+      {
+        "nombre": "tenet engañar es un procedimiento de rutina",
+        "archivo": "tenet engañar es un procedimiento de rutina.mp3"
+      },
+      {
+        "nombre": "tenet entendi que no trabajaba para ti ambos trabajamos para mi",
+        "archivo": "tenet entendi que no trabajaba para ti ambos trabajamos para mi.mp3"
+      },
+      {
+        "nombre": "tenet es un procedimiento de rutina ice",
+        "archivo": "tenet es un procedimiento de rutina ice.mp3"
+      },
+      {
+        "nombre": "tenet esperen una respuesta bilateral",
+        "archivo": "tenet esperen una respuesta bilateral.mp3"
+      },
+      {
+        "nombre": "tenet esta invertida su entropia va en reversa fision nuclear",
+        "archivo": "tenet esta invertida su entropia va en reversa fision nuclear.mp3"
+      },
+      {
+        "nombre": "tenet hablas de cronologia inversa",
+        "archivo": "tenet hablas de cronologia inversa.mp3"
+      },
+      {
+        "nombre": "tenet hasta donde se intentamos impedir la tercera guerra mundial",
+        "archivo": "tenet hasta donde se intentamos impedir la tercera guerra mundial.mp3"
+      },
+      {
+        "nombre": "tenet he visto demasiado y sigo vivo veo que decidiste confiar en mi",
+        "archivo": "tenet he visto demasiado y sigo vivo veo que decidiste confiar en mi.mp3"
+      },
+      {
+        "nombre": "tenet ir solo es peligrosos no sabes lo te te toparas si sales por esa puerta",
+        "archivo": "tenet ir solo es peligrosos no sabes lo te te toparas si sales por esa puerta.mp3"
+      },
+      {
+        "nombre": "tenet la suposicion optimista es esa",
+        "archivo": "tenet la suposicion optimista es esa.mp3"
+      },
+      {
+        "nombre": "tenet lo que haces es tu problema y no me incumbe",
+        "archivo": "tenet lo que haces es tu problema y no me incumbe.mp3"
+      },
+      {
+        "nombre": "tenet me parece que funge como una especie de intermediario entre esta epoca y el futuro",
+        "archivo": "tenet me parece que funge como una especie de intermediario entre esta epoca y el futuro.mp3"
+      },
+      {
+        "nombre": "tenet nadie que sepa el contenido de la capsula puede salir del campo",
+        "archivo": "tenet nadie que sepa el contenido de la capsula puede salir del campo.mp3"
+      },
+      {
+        "nombre": "tenet nadie se atreve a matarlo",
+        "archivo": "tenet nadie se atreve a matarlo.mp3"
+      },
+      {
+        "nombre": "tenet no hables de ti nada que revele quienes somos o que hacemos",
+        "archivo": "tenet no hables de ti nada que revele quienes somos o que hacemos.mp3"
+      },
+      {
+        "nombre": "tenet no hay forma de traerte de vuelta",
+        "archivo": "tenet no hay forma de traerte de vuelta.mp3"
+      },
+      {
+        "nombre": "tenet no lo has adivinado tu lo hiciste pero no cuando tu crees",
+        "archivo": "tenet no lo has adivinado tu lo hiciste pero no cuando tu crees.mp3"
+      },
+      {
+        "nombre": "tenet no necesitan saberlo mas preguntas estupidas",
+        "archivo": "tenet no necesitan saberlo mas preguntas estupidas.mp3"
+      },
+      {
+        "nombre": "tenet no puede despedirme aqui se acaba todo no",
+        "archivo": "tenet no puede despedirme aqui se acaba todo no.mp3"
+      },
+      {
+        "nombre": "tenet no te gustara",
+        "archivo": "tenet no te gustara.mp3"
+      },
+      {
+        "nombre": "tenet oculta del mundo hay una ciudad donde todo puede pasar",
+        "archivo": "tenet oculta del mundo hay una ciudad donde todo puede pasar.mp3"
+      },
+      {
+        "nombre": "tenet para hacer lo que hago necesito saber que amenaza enfrentamos",
+        "archivo": "tenet para hacer lo que hago necesito saber que amenaza enfrentamos.mp3"
+      },
+      {
+        "nombre": "tenet pero creerle a alguien que dice verdades a medias es dificil",
+        "archivo": "tenet pero creerle a alguien que dice verdades a medias es dificil.mp3"
+      },
+      {
+        "nombre": "tenet pria la ignorancia es nuestra municion",
+        "archivo": "tenet pria la ignorancia es nuestra municion.mp3"
+      },
+      {
+        "nombre": "tenet puertas a prueba de fuego ganzua",
+        "archivo": "tenet puertas a prueba de fuego ganzua.mp3"
+      },
+      {
+        "nombre": "tenet que caso tiene jurar en nuestro trabajo",
+        "archivo": "tenet que caso tiene jurar en nuestro trabajo.mp3"
+      },
+      {
+        "nombre": "tenet que crees que sean restos de una guerra por venir",
+        "archivo": "tenet que crees que sean restos de una guerra por venir.mp3"
+      },
+      {
+        "nombre": "tenet quien oye el mensaje la posteridad",
+        "archivo": "tenet quien oye el mensaje la posteridad.mp3"
+      },
+      {
+        "nombre": "tenet quieres estrellar un avion no desde el aire no seas dramatico",
+        "archivo": "tenet quieres estrellar un avion no desde el aire no seas dramatico.mp3"
+      },
+      {
+        "nombre": "tenet sabes sobre el proyecto manhatan",
+        "archivo": "tenet sabes sobre el proyecto manhatan.mp3"
+      },
+      {
+        "nombre": "tenet salvamos al mundo no puedes dejar nada a la suerte",
+        "archivo": "tenet salvamos al mundo no puedes dejar nada a la suerte.mp3"
+      },
+      {
+        "nombre": "tenet si no tienes la autoridad habla con quien este a cargo de los cabos sueltos",
+        "archivo": "tenet si no tienes la autoridad habla con quien este a cargo de los cabos sueltos.mp3"
+      },
+      {
+        "nombre": "tenet soy el protagonista de esta operacion",
+        "archivo": "tenet soy el protagonista de esta operacion.mp3"
+      },
+      {
+        "nombre": "tenet su objetivo era verificacion y confirmacion esta informacion tiene la ventaja de su experiencia",
+        "archivo": "tenet su objetivo era verificacion y confirmacion esta informacion tiene la ventaja de su experiencia.mp3"
+      },
+      {
+        "nombre": "tenet te esforzaras en hacerlo",
+        "archivo": "tenet te esforzaras en hacerlo.mp3"
+      },
+      {
+        "nombre": "tenet tenemos que salvarla aqui y ahora",
+        "archivo": "tenet tenemos que salvarla aqui y ahora.mp3"
+      },
+      {
+        "nombre": "tenet toda la operacion es una pinza temporal",
+        "archivo": "tenet toda la operacion es una pinza temporal.mp3"
+      },
+      {
+        "nombre": "tenet vamos a entrar mejor apoyenos",
+        "archivo": "tenet vamos a entrar mejor apoyenos.mp3"
+      },
+      {
+        "nombre": "tenet voy a hacerlo asi que acepto consejos",
+        "archivo": "tenet voy a hacerlo asi que acepto consejos.mp3"
+      },
+      {
+        "nombre": "tenet y por eso haras las cosas diferente ahora",
+        "archivo": "tenet y por eso haras las cosas diferente ahora.mp3"
+      },
+      {
+        "nombre": "tenet ya he visto esta clase de municiones casi me hiere",
+        "archivo": "tenet ya he visto esta clase de municiones casi me hiere.mp3"
+      },
+      {
+        "nombre": "tenet ya tienes un plan",
+        "archivo": "tenet ya tienes un plan.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Triple a",
+    "audios": [
+      {
+        "nombre": "la parka presentacion",
+        "archivo": "la parka presentacion.mp3"
+      },
+      {
+        "nombre": "mil por ciento guapo off",
+        "archivo": "mil por ciento guapo off.mp3"
+      },
+      {
+        "nombre": "mil por ciento guapo",
+        "archivo": "mil por ciento guapo.mp3"
+      },
+      {
+        "nombre": "mucha crema 1000% guapo shoker",
+        "archivo": "mucha crema 1000% guapo shoker.mp3"
+      },
+      {
+        "nombre": "negro casas",
+        "archivo": "negro casas.mp3"
+      },
+      {
+        "nombre": "presentacion l a park off",
+        "archivo": "presentacion l a park off.mp3"
+      },
+      {
+        "nombre": "santo llamando a blue demon",
+        "archivo": "santo llamando a blue demon.mp3"
+      },
+      {
+        "nombre": "shoker mil porciento guapo",
+        "archivo": "shoker mil porciento guapo.mp3"
+      },
+      {
+        "nombre": "soundtrack el santo",
+        "archivo": "soundtrack el santo.mp3"
+      },
+      {
+        "nombre": "triple a negro 4 40",
+        "archivo": "triple a negro 4 40.mp3"
+      },
+      {
+        "nombre": "triple a presentacion canek",
+        "archivo": "triple a presentacion canek.mp3"
+      },
+      {
+        "nombre": "triple a presentacion maximo",
+        "archivo": "triple a presentacion maximo.mp3"
+      },
+      {
+        "nombre": "triple a presentacion mister niebla",
+        "archivo": "triple a presentacion mister niebla.mp3"
+      },
+      {
+        "nombre": "triple a presentacion mistico",
+        "archivo": "triple a presentacion mistico.mp3"
+      },
+      {
+        "nombre": "triple a presentacion perros del mal",
+        "archivo": "triple a presentacion perros del mal.mp3"
+      }
+    ]
+  },
+  {
+    "nombre": "Viernes",
+    "audios": [
+      {
+        "nombre": "viernes temerarios chela",
+        "archivo": "viernes temerarios chela.mp3"
+      },
+      {
+        "nombre": "ya es viernes culos",
+        "archivo": "ya es viernes culos.mp3"
       }
     ]
   }
