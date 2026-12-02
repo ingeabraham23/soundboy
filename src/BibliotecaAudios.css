@@ -1,0 +1,262 @@
+
+.biblioteca-audios {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 18px;
+  background: #fff;
+  border-radius: 16px;
+  box-sizing: border-box;
+  color: #263238;
+  font-family: inherit;
+}
+
+/* ENCABEZADO */
+
+.audios-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.audios-icono {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8f0fe;
+  color: #2457a6;
+  border-radius: 14px;
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+.audios-header h2 {
+  font-size: 19px;
+  margin: 0 0 5px;
+  font-weight: 700;
+}
+
+.audios-header p {
+  margin: 0;
+  color: #77818c;
+  font-size: 13px;
+}
+
+/* CATEGORÍAS */
+
+.audios-categorias {
+  display: flex;
+  gap: 9px;
+  overflow-x: auto;
+  padding-bottom: 12px;
+  margin-bottom: 15px;
+  scrollbar-width: thin;
+}
+
+.categoria-audio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 13px;
+  border: 1px solid #e3e8ef;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #526170;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.categoria-audio small {
+  padding: 3px 6px;
+  border-radius: 6px;
+  background: #e9edf2;
+  font-size: 11px;
+}
+
+.categoria-audio.activa {
+  background: #2457a6;
+  color: #fff;
+  border-color: #2457a6;
+}
+
+.categoria-audio.activa small {
+  background: rgba(255,255,255,.2);
+  color: #fff;
+}
+
+/* BUSCADOR */
+
+.audios-buscador {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 14px;
+  background: #f5f7fa;
+  border: 1px solid #e5e9ef;
+  border-radius: 10px;
+  color: #89939e;
+  margin-bottom: 20px;
+}
+
+.audios-buscador input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #263238;
+  font-size: 14px;
+}
+
+.audios-buscador input::placeholder {
+  color: #9aa3ad;
+}
+
+/* LISTA */
+
+.audios-lista-titulo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.audios-lista-titulo h3 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.audios-lista-titulo span {
+  color: #89939e;
+  font-size: 12px;
+}
+
+.audio-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #edf0f3;
+  border-radius: 12px;
+  margin-bottom: 9px;
+  transition: .2s;
+}
+
+.audio-item.reproduciendo {
+  background: #f0f5ff;
+  border-color: #b8ccef;
+}
+
+.audio-informacion {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1;
+}
+
+.audio-miniatura {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: #eef2f7;
+  color: #4269a5;
+  font-size: 16px;
+}
+
+.audio-detalles {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.audio-detalles strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.audio-detalles span {
+  font-size: 11px;
+  color: #929ba5;
+}
+
+.audio-acciones {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.audio-btn {
+  width: 37px;
+  height: 37px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.audio-btn.reproducir {
+  background: #2457a6;
+  color: white;
+}
+
+.audio-btn.descargar {
+  background: #eaf5ed;
+  color: #26834b;
+}
+
+.audio-btn:active {
+  transform: scale(.94);
+}
+
+/* SIN RESULTADOS */
+
+.audios-vacio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 15px;
+  color: #a0aab5;
+  gap: 10px;
+}
+
+.audios-vacio svg {
+  font-size: 28px;
+}
+
+.audios-vacio p {
+  margin: 0;
+  font-size: 13px;
+}
+
+/* MÓVILES */
+
+@media (max-width: 480px) {
+  .biblioteca-audios {
+    padding: 13px;
+  }
+
+  .audios-header h2 {
+    font-size: 17px;
+  }
+
+  .audio-item {
+    padding: 10px;
+  }
+
+  .audio-detalles strong {
+    font-size: 12px;
+  }
+}
